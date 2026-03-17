@@ -1,0 +1,13 @@
+apiVersion: v1
+kind: Service
+metadata:
+  name: strange-mcclintock-9a6fad63c1-srv
+  namespace: apps-release
+spec:
+  selector:
+    app: strange-mcclintock-9a6fad63c1
+  ports:
+    - protocol: TCP
+      port: 80
+      targetPort: 7070
+  type: ClusterIP
